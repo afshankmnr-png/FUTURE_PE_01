@@ -10,7 +10,7 @@ The project focuses on generating website copy for different business types base
 
 ## Business Chosen
 
-**Business Name:** Brew & Bite Cafe
+**Business Name:** Brew & Bite  Cafe
 
 **Business Type:** Cafe
 
