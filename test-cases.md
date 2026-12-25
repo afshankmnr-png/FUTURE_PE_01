@@ -120,3 +120,13 @@ Friendly: Come In for Great Coffee and Happy Moments!
 
 Professional: Enjoy Quality coffee requirements at our cafe
 Confident but Simple:Great Coffee.Tasty Bites.Better breaks
+Add actual sample outputs for the salon, clinic and digital agency tests.:
+Beauty Salon – Glow Beauty Studio
+- Headline: Beauty and Care That Make You Feel Special.
+- CTA: Book Your Appointment Today!
+Clinic – Care Plus Clinic
+- Headline: Caring for Your Health, Every Step of the Way.
+- CTA: Schedule Your Consultation Today!
+Digital Agency – Creative Web Solutions
+- Headline: Simple Digital Solutions for Growing Businesses.
+- CTA: Let's Build Your Online Presence!
