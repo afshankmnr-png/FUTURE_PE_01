@@ -1,72 +1,122 @@
 # Prompt Testing and Test Cases
 
-## Project
+## Project Name
 AI Website Copy Generator for Local Business
 
-## Objective
-To test whether the structured prompts generate suitable website content for different business types and writing tones.
+## 1. Objective
 
-## Test Case 1: Cafe
+The objective of testing is to verify whether structured AI prompts generate suitable website content for different local businesses and writing tones.
+
+## 2. Test Case 1 – Cafe
 
 **Input:**
+- Business Name: Brew & Bite Cafe
 - Business Type: Cafe
+- Location: Karimnagar
+- Services: Coffee, tea, snacks and desserts
 - Target Audience: Students and families
 - Tone: Friendly
 
-**Expected Output:**
-A welcoming homepage headline, cafe introduction, food and beverage descriptions and visit-us CTA.
+**Prompt:**
 
-**Result:** Successfully generated sample cafe website copy.
+Generate a homepage headline, introduction and CTA for a friendly local cafe.
 
-## Test Case 2: Beauty Salon
+**AI-Generated Output:**
+
+Headline: Good Coffee, Great Food, Wonderful Moments!
+
+Introduction: Welcome to Brew & Bite Cafe! Enjoy your favourite coffee, delicious snacks and sweet treats in a comfortable and welcoming atmosphere.
+
+CTA: Visit Us Today and Enjoy Your Favourite Treats!
+
+**Result:** Successful.
+
+## 3. Test Case 2 – Beauty Salon
 
 **Input:**
+- Business Name: Glow Beauty Studio
 - Business Type: Beauty Salon
+- Location: Karimnagar
+- Services: Haircut, facial and bridal makeup
 - Target Audience: Beauty and personal care customers
 - Tone: Friendly
 
-**Expected Output:**
-An attractive homepage, beauty service descriptions and appointment-booking CTA.
+**Prompt:**
 
-**Result:** Prompt designed to generate salon-specific website content.
+Generate an attractive homepage headline, short introduction and appointment CTA for a beauty salon.
 
-## Test Case 3: Clinic
+**AI-Generated Output:**
+
+Headline: Discover Your Beauty, Shine with Confidence!
+
+Introduction: Welcome to Glow Beauty Studio! Explore beauty and hair care services in a comfortable and welcoming environment.
+
+CTA: Book Your Beauty Appointment Today!
+
+**Result:** Successful.
+
+## 4. Test Case 3 – Clinic
 
 **Input:**
+- Business Name: Care Plus Clinic
 - Business Type: Clinic
-- Target Audience: Patients
+- Location: Karimnagar
+- Services: General consultation and health checkups
+- Target Audience: Patients and families
 - Tone: Professional
 
-**Expected Output:**
-Clear homepage information, consultation service descriptions and contact CTA.
+**Prompt:**
 
-**Result:** Prompt designed to generate professional clinic website content without unsupported medical claims.
+Generate professional homepage content and a contact CTA for a local clinic.
 
-## Test Case 4: Digital Agency
+**AI-Generated Output:**
+
+Headline: Healthcare Information and Support for Your Well-being.
+
+Introduction: Welcome to Care Plus Clinic. Our clinic provides general consultation and health checkup services in a professional environment.
+
+CTA: Contact Our Clinic to Learn More About Our Services.
+
+**Result:** Successful.
+
+## 5. Test Case 4 – Digital Agency
 
 **Input:**
+- Business Name: Creative Web Solutions
 - Business Type: Digital Agency
-- Target Audience: Business owners and startups
+- Location: Karimnagar
+- Services: Website development, SEO and digital marketing
+- Target Audience: Startups and business owners
 - Tone: Confident but Simple
 
-**Expected Output:**
-A clear value proposition, digital service descriptions and enquiry CTA.
+**Prompt:**
 
-**Result:** Prompt designed to generate confident and simple agency website content.
+Generate a clear homepage headline, introduction and enquiry CTA for a digital agency.
 
-## Test Case 5: Tone Adaptation
+**AI-Generated Output:**
+
+Headline: Build Your Online Presence with Confidence!
+
+Introduction: Creative Web Solutions helps businesses establish their online presence through website development, SEO and digital marketing services.
+
+CTA: Ready to Grow Online? Contact Our Team Today!
+
+**Result:** Successful.
+
+## 6. Test Case 5 – Tone Adaptation
 
 **Input:**
 - Business Type: Cafe
-- Writing Tones: Friendly, Professional and Confident but Simple
+- Business Name: Brew & Bite Cafe
+- Tone: Friendly, Professional and Confident but Simple
 
-**Expected Output:**
-Three different versions of the same business content.
+**Prompt:**
 
-**Result:** Successfully demonstrated three writing styles in the tone adaptation examples.
+Generate the same cafe homepage headline in three different writing tones.
 
-## Testing Conclusion
+**AI-Generated Output:**
 
-The structured prompts cover different local business categories and writing tones. They provide reusable instructions for generating homepage copy, services page content and CTA sections.
+Friendly: Come In for Great Coffee and Happy Moments!
 
-Further testing with actual business information is recommended before using the generated content commercially.
+Professional: Enjoy Quality coffee requirements at our cafe
+Confident but Simple:Great Coffee.Tasty Bites.Better breaks
